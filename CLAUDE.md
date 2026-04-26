@@ -9,14 +9,27 @@
 
 ## 技術スタック
 
-<!-- プロジェクト開始時に更新してください -->
-- フロントエンド: (未定)
-- バックエンド: (未定)
-- データベース: (未定)
+- フロントエンド: React 19 + Vite 6
+- 認証・バックエンド: Supabase
+- ルーティング: React Router v7
 
 ## ディレクトリ構成
 
-<!-- プロジェクト構成が固まったら更新してください -->
+```
+src/
+├── main.jsx              # エントリーポイント
+├── App.jsx               # ルーティング定義
+├── supabaseClient.js     # Supabaseクライアント初期化
+├── contexts/
+│   └── AuthContext.jsx   # 認証状態の管理
+├── pages/
+│   ├── Login.jsx         # ログイン画面
+│   ├── Signup.jsx        # 会員登録画面
+│   └── Properties.jsx    # 物件一覧画面
+└── components/
+    ├── PrivateRoute.jsx  # 認証ガード
+    └── PropertyCard.jsx  # 物件カード
+```
 
 ## 開発コマンド
 
