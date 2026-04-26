@@ -97,6 +97,11 @@ chore: ビルド・設定変更
 - `git push --force` は原則禁止（`main` ブランチへは特に厳禁）
 - プッシュ前に `git status` で不要なファイルが含まれていないか確認する
 
+## デプロイ情報
+
+- 本番URL：https://realestate-app-xi-virid.vercel.app
+- Supabaseプロジェクト名：realestate-app
+
 ## コーディング規約
 
 - コメントは原則書かない（変数名・関数名で意図を表現する）
